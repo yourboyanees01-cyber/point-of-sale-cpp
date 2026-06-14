@@ -1,0 +1,12 @@
+# Compiled binaries
+*.exe
+*.o
+*.out
+
+# Dev-C++ project files
+*.dev
+*.layout
+
+# Windows
+Thumbs.db
+Desktop.ini
